@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-**soap-api-core-base-image** is a Java 21 / Spring Boot 4.1.x framework library that provides a SOAP-to-REST gateway
+**soap-api-core-base-image** is a Java 25 / Spring Boot 4.1.x framework library that provides a SOAP-to-REST gateway
 for converting SOAP endpoint requests to REST backend calls. It offers comprehensive audit logging, Keycloak-based
 authentication, and header propagation for distributed tracing and source system identification.
 
@@ -74,7 +74,7 @@ Coverage exclusions:
 
 ### Language & Tooling
 
-- **Java 21** — use modern features (records for value objects, sealed classes where appropriate,
+- **Java 25** — use modern features (records for value objects, sealed classes where appropriate,
   text blocks for multi-line strings).
 - **Spring Boot 4.1.x** — prefer constructor injection with `@RequiredArgsConstructor` (if using
   Lombok) or explicit constructors.
@@ -267,7 +267,7 @@ No local development database needed—this is a stateless gateway library.
 
 ### Prerequisites
 
-- Java 21 JDK
+- Java 25 JDK
 - Maven 3.8+
 
 ### Running the Application
